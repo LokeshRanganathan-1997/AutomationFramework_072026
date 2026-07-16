@@ -1,7 +1,7 @@
 public class SearchTest {
 
-    public void search() {
-        System.out.println("Search Test");
+    public void searchTest() {
+        System.out.println("Search Automation");
     }
 
 }
