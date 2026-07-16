@@ -1,7 +1,9 @@
 public class LoginTest {
 
-    public void login() {
-        System.out.println("Login Test");
+    public void loginTest() {
+
+        System.out.println("Login Test Executed");
+
     }
 
 }
